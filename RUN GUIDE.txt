@@ -1,0 +1,15 @@
+services.msc
+
+docker system prune -a --volumes
+
+docker compose up -d
+
+docker compose down
+
+netstat -ano | findstr :3306
+
+tasklist | findstr 1276
+tasklist | findstr 12648
+
+
+
