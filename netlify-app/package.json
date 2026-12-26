@@ -1,0 +1,12 @@
+{
+  "name": "oems-netlify",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --check public/app.js && node scripts/test.mjs",
+    "dev": "node scripts/local.mjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "11.1.15"
+  }
+}
